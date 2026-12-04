@@ -1,6 +1,6 @@
 name = "spun-moviebox-api"
-main = "src/index.ts",
-compatibility_date": "2025-02-04",
+main = "src/index.ts" ,
+compatibility_date = "2025-02-04",
 
 [vars]
 NIGERIA_IP = "197.211.52.65"
